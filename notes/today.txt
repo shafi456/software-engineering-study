@@ -1,0 +1,5 @@
+1. running from the directory the user is already in is where a script is run despite where the
+script is located.
+2. os.getcwd() means get the current working directory.
+3. so if coding is important that means i will have to do problem solving in leetcode/codeforces
+for my next job? am i correct or wrong?
