@@ -1,0 +1,4 @@
+branch is another parallel world for git where changes made do not affect main branch and when
+feature is finished we can merge it with main.
+a pull request is the pull some changes from another branch to main but with a page where team
+can comment and review differences and code.
