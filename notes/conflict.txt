@@ -1,1 +1,1 @@
-My favorite language: Python
+My favorite language: SQL
