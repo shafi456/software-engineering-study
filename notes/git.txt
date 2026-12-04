@@ -1,0 +1,3 @@
+git init starts tracking the folder by creating a .git.
+git add moves the files to the staging and git commit saves the staged changes as a commit
+git diff shows changes we have not staged yet
