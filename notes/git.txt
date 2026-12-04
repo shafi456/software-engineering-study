@@ -3,3 +3,4 @@ git add moves the files to the staging and git commit saves the staged changes a
 git diff shows changes we have not staged yet
 git add moves the files to the staging and git commit saves the staged changes as a commit
 git diff shows changes we have not staged yet
+editing git.txt
