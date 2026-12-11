@@ -1,13 +1,11 @@
 def word_counts(text: str) -> dict[str, int]:
     # Lowercase everything, treat anything that isn't a letter or digit as a space, then count the words.
     # word_counts("The cat and the hat.") -> {"the": 2, "cat": 1, "and": 1, "hat": 1}
-    text = "".join(ch if ch.isalnum() else " " for ch in text)
+    text = "".join(ch if ch.isalnum() else " " for ch in text.lower())
     text = text.split()
     counts = {}
     for word in text:
-        alnum_only = "".join(ch for ch in word if ch.isalnum())
-        alnum_only = alnum_only.lower()
-        counts[alnum_only] = counts.get(alnum_only, 0) + 1
+        counts[word] = counts.get(word, 0) + 1
     return counts
 
 
