@@ -1,6 +1,7 @@
 def word_counts(text: str) -> dict[str, int]:
     # Lowercase everything, treat anything that isn't a letter or digit as a space, then count the words.
     # word_counts("The cat and the hat.") -> {"the": 2, "cat": 1, "and": 1, "hat": 1}
+    text = "".join(ch if ch.isalnum() else " " for ch in text)
     text = text.split()
     counts = {}
     for word in text:
@@ -53,6 +54,8 @@ def duplicate_phones(contacts: list[dict]) -> set[str]:
 
 if __name__ == "__main__":
     assert word_counts("The cat and the hat.") == {"the": 2, "cat": 1, "and": 1, "hat": 1}
+    assert word_counts("Wait - what?") == {"wait": 1, "what": 1}
+    assert word_counts("cat,dog") == {"cat": 1, "dog": 1}
     assert word_counts("") == {}
     assert word_counts("The end!") == {"the": 1, "end": 1}
     assert top_words({"the": 2, "cat": 3, "and": 1, "hat": 1}, 2) == [('cat', 3), ('the', 2)]
